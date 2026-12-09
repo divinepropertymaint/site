@@ -1,5 +1,10 @@
 [
   {
+    "name": "Google",
+    "link": "https://g.co/kgs/hzVL4Jx",
+    "icon": "uicon uicon-google"
+  },
+  {
     "name": "Facebook",
     "link": "https://www.facebook.com/people/Divine-Property-Maintenance/61557833369440/",
     "icon": "uicon uicon-facebook"
@@ -8,10 +13,5 @@
     "name": "Instagram",
     "link": "https://www.instagram.com/divinepropertymaintenance/",
     "icon": "uicon uicon-instagram"
-  },
-  {
-    "name": "Google",
-    "link": "https://g.co/kgs/hzVL4Jx",
-    "icon": "uicon uicon-google"
   }
 ]
