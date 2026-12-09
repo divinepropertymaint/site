@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://divinepropertymaintenance.com/</loc>
-  <lastmod>2024-07-17T20:05:35+00:00</lastmod>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://divinepropertymaintenance.com/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/services/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/about-us/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/contact/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/gallery/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/commercial-hoa-pressure-washing/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/roof-cleaning-sealing/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/paver-cleaning-sealing/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/exterior-window-cleaning/</loc></url>
+  <url><loc>https://divinepropertymaintenance.com/pressure-washing-soft-washing/</loc></url>
 </urlset>
