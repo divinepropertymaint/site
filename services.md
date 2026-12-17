@@ -3,7 +3,7 @@ title: "Services"
 meta_title: "Divine Property Maintenance"
 description: "Explore residential, commercial, and HOA exterior cleaning from Vero Beach to Palm Beach County. Compare services and get a free quote."
 layout: default
-banner_image: "../assets/images/gallery/image21.jpeg"
+banner_image: "/assets/images/gallery/divine-boys-girls-club-stuart-exterior.jpg"
 bodyClass: page-projects-list
 ---
 <style>
