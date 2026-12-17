@@ -4,3 +4,20 @@
 @use "variable";
 @use "components/fonts";
 @use "main";
+// Readable call links in the light banners on the five service detail pages.
+.bg-light a.btn.btn-outline-dark[href="tel:+17726785016"] {
+  color: var(--primary);
+  background-color: transparent;
+  border-color: var(--primary);
+
+  &:hover, &:focus-visible, &:active {
+    color: var(--white);
+    background-color: var(--primary);
+    border-color: var(--primary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+}
